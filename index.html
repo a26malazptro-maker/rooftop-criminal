@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b16" />
+  <title>ROOFTOP CRIMINAL</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <header class="topbar">
+      <div class="brand">ROOFTOP <span>CRIMINAL</span></div>
+      <div class="stats">
+        <div class="stat"><small>DINERO</small><b id="money">$0</b></div>
+        <div class="stat"><small>BOTÍN</small><b id="loot">0 / 5</b></div>
+        <div class="stat"><small>HABILIDAD</small><b id="level">SALTO I</b></div>
+      </div>
+    </header>
+    <section class="mission">
+      <div class="eyebrow">MISIÓN ACTIVA · 01</div>
+      <strong id="mission-title">Ecos en las alturas</strong>
+      <p id="mission-text">Recoge 5 núcleos luminosos repartidos por los tejados.</p>
+      <div class="progress"><i id="progress"></i></div>
+    </section>
+    <div class="center-message" id="message">Encuentra los núcleos y llega a la torre.</div>
+    <div class="prompt" id="prompt">E · INTERACTUAR</div>
+    <div class="bottom">
+      <div class="controls">WASD MOVER <span>·</span> ESPACIO SALTAR <span>·</span> SHIFT CORRER <span>·</span> E INTERACTUAR <span>·</span> RATÓN MIRAR</div>
+      <button id="room-toggle">MULTIJUGADOR</button>
+    </div>
+    <div class="room-panel hidden" id="room-panel">
+      <button class="close" id="close-room">×</button>
+      <div class="eyebrow">COOPERATIVO ONLINE</div>
+      <h2>Juega con tu equipo</h2>
+      <p>Abre una sala y comparte el código con tus amigos.</p>
+      <button class="primary" id="create-room">CREAR SALA</button>
+      <div class="join-row"><input id="room-code" maxlength="6" placeholder="CÓDIGO" /><button id="join-room">UNIRSE</button></div>
+      <div id="room-status">Servidor: desconectado</div>
+    </div>
+    <div class="crosshair">＋</div>
+    <div class="intro" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow">UNA CIUDAD. MIL TEJADOS.</div>
+        <h1>ROOFTOP<br/><span>CRIMINAL</span></h1>
+        <p>Salta entre azoteas, explora lugares secretos y reúne botines en una ciudad que nunca duerme.</p>
+        <button id="start">ENTRAR EN LA CIUDAD</button>
+        <small>WASD · ESPACIO · SHIFT · E · RATÓN</small>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
